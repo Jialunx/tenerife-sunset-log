@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-23",
+ "camera": "Windy webcam La Quinta, Santa Úrsula (north coast, facing west)",
+ "rule": "tf-v0",
+ "label": "grey",
+ "note": "Sky colour from one webcam, a few frames between 17:00 and 19:30 local. label burn = vivid, meh = some colour, grey = none, null = no usable frames. Thresholds copied from the London log, not yet calibrated for Tenerife. Compare with forecasts/<date>.json, region \"north\", sunset.",
+ "warm": 0.019,
+ "warm_ref": 0.0,
+ "vivid": 0.005,
+ "best_frame": "18:02",
+ "frames": [
+  {
+   "time": "17:10",
+   "warm": 0.0,
+   "vivid": 0.0,
+   "bright": 0.532
+  },
+  {
+   "time": "18:02",
+   "warm": 0.019,
+   "vivid": 0.005,
+   "bright": 0.577
+  },
+  {
+   "time": "18:52",
+   "warm": 0.0,
+   "vivid": 0.0,
+   "bright": 0.555
+  }
+ ]
+}
