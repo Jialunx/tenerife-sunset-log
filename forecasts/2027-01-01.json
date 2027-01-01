@@ -1,0 +1,1115 @@
+{
+ "issued": "2027-01-01T09:25+00:00",
+ "place": "Tenerife, 6 regions (sw, west, high = Teide plateau, north, ne = Anaga, se)",
+ "method": "Open-Meteo low/mid/high cloud at the region and 30–400 km toward the sun; 5 models equal weight; p = 0–1 chance of colour at the best moment (sunset −10…+20 min, sunrise −20…+10 min). Times UTC.",
+ "regions": {
+  "sw": {
+   "lat": 28.1,
+   "lon": -16.75
+  },
+  "west": {
+   "lat": 28.33,
+   "lon": -16.9
+  },
+  "high": {
+   "lat": 28.25,
+   "lon": -16.66
+  },
+  "north": {
+   "lat": 28.4,
+   "lon": -16.62
+  },
+  "ne": {
+   "lat": 28.54,
+   "lon": -16.22
+  },
+  "se": {
+   "lat": 28.05,
+   "lon": -16.54
+  }
+ },
+ "sunset": {
+  "sw": {
+   "2027-01-01": {
+    "time": "2027-01-01T18:22Z",
+    "p": 0.02,
+    "models_yes": "0/5",
+    "short": "阴天",
+    "per_model": {
+     "ecmwf_ifs025": 0.096,
+     "icon_seamless": 0.006,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T18:23Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "晴，干净",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T18:24Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "晴，干净",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T18:25Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T18:25Z",
+    "p": 0.445,
+    "models_yes": "2/4",
+    "short": "阴天",
+    "per_model": {
+     "ecmwf_ifs025": 0.866,
+     "icon_seamless": 0.129,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.784
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T18:26Z",
+    "p": 0.658,
+    "models_yes": "3/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 0.631,
+     "icon_seamless": 0,
+     "gfs_seamless": 1,
+     "ukmo_seamless": 1
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T18:27Z",
+    "p": 0.436,
+    "models_yes": "2/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.746
+    }
+   }
+  },
+  "west": {
+   "2027-01-01": {
+    "time": "2027-01-01T18:23Z",
+    "p": 0.005,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0.023,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T18:23Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "晴，干净",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T18:24Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T18:25Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T18:25Z",
+    "p": 0.558,
+    "models_yes": "3/4",
+    "short": "有一些颜色",
+    "per_model": {
+     "ecmwf_ifs025": 0.866,
+     "icon_seamless": 0.465,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.903
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T18:26Z",
+    "p": 0.71,
+    "models_yes": "3/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0.001,
+     "gfs_seamless": 1,
+     "ukmo_seamless": 0.839
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T18:27Z",
+    "p": 0.423,
+    "models_yes": "2/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.691
+    }
+   }
+  },
+  "high": {
+   "2027-01-01": {
+    "time": "2027-01-01T18:22Z",
+    "p": 0.021,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0.079,
+     "icon_seamless": 0.027,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T18:22Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T18:23Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T18:24Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T18:25Z",
+    "p": 0.459,
+    "models_yes": "3/4",
+    "short": "有一些颜色",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0.394,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.44
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T18:25Z",
+    "p": 0.518,
+    "models_yes": "3/4",
+    "short": "有一些颜色",
+    "per_model": {
+     "ecmwf_ifs025": 0.614,
+     "icon_seamless": 0.021,
+     "gfs_seamless": 0.437,
+     "ukmo_seamless": 1
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T18:26Z",
+    "p": 0.465,
+    "models_yes": "2/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.859
+    }
+   }
+  },
+  "north": {
+   "2027-01-01": {
+    "time": "2027-01-01T18:21Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T18:22Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T18:23Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T18:23Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T18:24Z",
+    "p": 0.351,
+    "models_yes": "2/4",
+    "short": "有一些颜色",
+    "per_model": {
+     "ecmwf_ifs025": 0.732,
+     "icon_seamless": 0.258,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.412
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T18:25Z",
+    "p": 0.583,
+    "models_yes": "3/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 0.507,
+     "icon_seamless": 0,
+     "gfs_seamless": 1,
+     "ukmo_seamless": 0.826
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T18:26Z",
+    "p": 0.355,
+    "models_yes": "2/4",
+    "short": "有一些颜色",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.419
+    }
+   }
+  },
+  "ne": {
+   "2027-01-01": {
+    "time": "2027-01-01T18:19Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "阴天",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T18:20Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T18:21Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "阴天",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T18:21Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T18:22Z",
+    "p": 0.299,
+    "models_yes": "1/4",
+    "short": "有一些颜色",
+    "per_model": {
+     "ecmwf_ifs025": 0.745,
+     "icon_seamless": 0.345,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.107
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T18:23Z",
+    "p": 0.47,
+    "models_yes": "2/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 0.191,
+     "icon_seamless": 0.531,
+     "gfs_seamless": 1,
+     "ukmo_seamless": 0.159
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T18:24Z",
+    "p": 0.408,
+    "models_yes": "2/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.633
+    }
+   }
+  },
+  "se": {
+   "2027-01-01": {
+    "time": "2027-01-01T18:22Z",
+    "p": 0.001,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0.006,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T18:22Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "晴，干净",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0.001,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T18:23Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T18:24Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T18:25Z",
+    "p": 0.515,
+    "models_yes": "3/4",
+    "short": "有一些颜色",
+    "per_model": {
+     "ecmwf_ifs025": 0.866,
+     "icon_seamless": 0.355,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.837
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T18:25Z",
+    "p": 0.502,
+    "models_yes": "2/4",
+    "short": "晴，干净",
+    "per_model": {
+     "ecmwf_ifs025": 0.009,
+     "icon_seamless": 0,
+     "gfs_seamless": 1,
+     "ukmo_seamless": 1
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T18:26Z",
+    "p": 0.5,
+    "models_yes": "2/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 1
+    }
+   }
+  }
+ },
+ "sunrise": {
+  "sw": {
+   "2027-01-01": {
+    "time": "2027-01-01T08:00Z",
+    "p": 0.002,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0.008,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T08:00Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T08:00Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T08:00Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T08:00Z",
+    "p": 0.109,
+    "models_yes": "1/4",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.435
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T08:01Z",
+    "p": 0.867,
+    "models_yes": "4/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 0.997,
+     "icon_seamless": 0.706,
+     "gfs_seamless": 0.764,
+     "ukmo_seamless": 1
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T08:01Z",
+    "p": 0.418,
+    "models_yes": "2/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 0.01,
+     "icon_seamless": 0.61,
+     "gfs_seamless": 0.05,
+     "ukmo_seamless": 1
+    }
+   }
+  },
+  "west": {
+   "2027-01-01": {
+    "time": "2027-01-01T08:01Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T08:01Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T08:01Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T08:01Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T08:02Z",
+    "p": 0.101,
+    "models_yes": "1/4",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.405
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T08:02Z",
+    "p": 0.769,
+    "models_yes": "4/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 0.712,
+     "icon_seamless": 0.835,
+     "gfs_seamless": 0.745,
+     "ukmo_seamless": 0.783
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T08:02Z",
+    "p": 0.403,
+    "models_yes": "2/4",
+    "short": "有一些颜色",
+    "per_model": {
+     "ecmwf_ifs025": 0.126,
+     "icon_seamless": 0,
+     "gfs_seamless": 0.485,
+     "ukmo_seamless": 1
+    }
+   }
+  },
+  "high": {
+   "2027-01-01": {
+    "time": "2027-01-01T08:00Z",
+    "p": 0.004,
+    "models_yes": "0/5",
+    "short": "云海 + 晴",
+    "per_model": {
+     "ecmwf_ifs025": 0.01,
+     "icon_seamless": 0.011,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T08:00Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "晴，干净",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T08:00Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T08:00Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T08:00Z",
+    "p": 0.275,
+    "models_yes": "1/4",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0.101,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 1
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T08:01Z",
+    "p": 0.723,
+    "models_yes": "4/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 0.507,
+     "icon_seamless": 0.713,
+     "gfs_seamless": 0.671,
+     "ukmo_seamless": 1
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T08:01Z",
+    "p": 0.306,
+    "models_yes": "1/4",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0.031,
+     "icon_seamless": 0.015,
+     "gfs_seamless": 0.18,
+     "ukmo_seamless": 1
+    }
+   }
+  },
+  "north": {
+   "2027-01-01": {
+    "time": "2027-01-01T08:00Z",
+    "p": 0.01,
+    "models_yes": "0/5",
+    "short": "东边挡光",
+    "per_model": {
+     "ecmwf_ifs025": 0.046,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0.003
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T08:00Z",
+    "p": 0.027,
+    "models_yes": "0/5",
+    "short": "阴天",
+    "per_model": {
+     "ecmwf_ifs025": 0.137,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T08:00Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T08:00Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "阴天",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T08:01Z",
+    "p": 0.12,
+    "models_yes": "1/4",
+    "short": "东边挡光",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0.058,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.424
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T08:01Z",
+    "p": 0.883,
+    "models_yes": "4/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0.818,
+     "gfs_seamless": 0.713,
+     "ukmo_seamless": 1
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T08:01Z",
+    "p": 0.266,
+    "models_yes": "1/4",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0.043,
+     "icon_seamless": 0.022,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 1
+    }
+   }
+  },
+  "ne": {
+   "2027-01-01": {
+    "time": "2027-01-01T07:58Z",
+    "p": 0.075,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0.042,
+     "icon_seamless": 0.02,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0.308,
+     "ukmo_seamless": 0.005
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T07:59Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "阴天",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T07:59Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T07:59Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "阴天",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T07:59Z",
+    "p": 0.029,
+    "models_yes": "0/4",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0.003,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.113
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T07:59Z",
+    "p": 0.802,
+    "models_yes": "4/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 0.985,
+     "icon_seamless": 0.734,
+     "gfs_seamless": 0.681,
+     "ukmo_seamless": 0.809
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T08:00Z",
+    "p": 0.487,
+    "models_yes": "2/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 0.103,
+     "icon_seamless": 0,
+     "gfs_seamless": 0.846,
+     "ukmo_seamless": 1
+    }
+   }
+  },
+  "se": {
+   "2027-01-01": {
+    "time": "2027-01-01T07:59Z",
+    "p": 0.002,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0.001,
+     "icon_seamless": 0.01,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-02": {
+    "time": "2027-01-02T07:59Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-03": {
+    "time": "2027-01-03T07:59Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-04": {
+    "time": "2027-01-04T07:59Z",
+    "p": 0,
+    "models_yes": "0/5",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0,
+     "gfs_seamless": 0,
+     "meteofrance_seamless": 0,
+     "ukmo_seamless": 0
+    }
+   },
+   "2027-01-05": {
+    "time": "2027-01-05T08:00Z",
+    "p": 0.058,
+    "models_yes": "0/4",
+    "short": "一般",
+    "per_model": {
+     "ecmwf_ifs025": 0,
+     "icon_seamless": 0.012,
+     "gfs_seamless": 0,
+     "ukmo_seamless": 0.221
+    }
+   },
+   "2027-01-06": {
+    "time": "2027-01-06T08:00Z",
+    "p": 0.871,
+    "models_yes": "4/4",
+    "short": "很可能火烧云",
+    "per_model": {
+     "ecmwf_ifs025": 1,
+     "icon_seamless": 0.892,
+     "gfs_seamless": 0.698,
+     "ukmo_seamless": 0.895
+    }
+   },
+   "2027-01-07": {
+    "time": "2027-01-07T08:00Z",
+    "p": 0.41,
+    "models_yes": "2/4",
+    "short": "有一些颜色",
+    "per_model": {
+     "ecmwf_ifs025": 0.169,
+     "icon_seamless": 0.466,
+     "gfs_seamless": 0.004,
+     "ukmo_seamless": 1
+    }
+   }
+  }
+ }
+}
